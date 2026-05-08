@@ -1,0 +1,20 @@
+// Array of 5 grocery store items
+let groceryItems = ["apples", "bread", "milk", "eggs", "butter"];
+
+// Array of 3 prices
+let prices = [1.99, 3.49, 2.75];
+
+// Log the entire grocery items array
+console.log(groceryItems);
+
+// Log the entire prices array
+console.log(prices);
+
+// Log three individual grocery items
+console.log(groceryItems[0]);
+console.log(groceryItems[1]);
+console.log(groceryItems[2]);
+
+// Log two individual prices
+console.log(prices[0]);
+console.log(prices[1]);
